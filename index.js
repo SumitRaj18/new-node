@@ -11,5 +11,5 @@ app.get('/health',(req,res)=>{
     res.json({status:'ok'})
 })
 app.listen(PORT,()=>{
-    console.log(`Server is running at ${PORT}`)
+    console.log(`Server is running at ${PORT} ...`)
 })
