@@ -8,7 +8,7 @@ app.get('/',(req,res)=>{
     res.send('Hello')
 })
 app.get('/health',(req,res)=>{
-    res.json({status:'ok'})
+    res.json({"status":'ok'})
 })
 app.listen(PORT,()=>{
     console.log(`Server is running at ${PORT} ...`)
