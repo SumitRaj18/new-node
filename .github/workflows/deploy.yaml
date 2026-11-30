@@ -27,7 +27,7 @@ jobs:
        key : ${{ secrets.EC2_KEY }}
        script: |
          set -e
-         cd /var/www/nodeapp
+         cd /var/www/nodeapp/new-node
          git fetch origin main
          git reset --hard origin/main
          npm ci
